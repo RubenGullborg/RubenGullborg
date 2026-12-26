@@ -6,7 +6,7 @@ const Ruben = {
   // Languages I speak, both to humans and computers
   code: [
     "JavaScript/TypeScript", 
-    "Python", "C", "C++", "C#", 
+    "Python", "C", "C++", "C#", "Kotlin",
     "Danish (native)", "English (fluent), Spanish (garbage)"
   ],
 
@@ -18,35 +18,30 @@ const Ruben = {
    // Things I'm actually good at
   expertise: [
     "Explaining technical concepts to non-technical people"
-    "Design Systems, aka making buttons look the same everywhere",
     "UI/UX",
     "Writing code i'll hate in 6 months",
   ],
 
   interests: [
-    "Web Development",
     "Design theory"
     "De-centralization",
     "Optimization",
-    "Open-source",
+    "Local LLMs",
   ],
 
   // Formal brain training
-  education: "Currently pursuing a degree in Software Engineering at Aarhus University, Denmark.",
+  education: "Currently pursuing a Masters degree in Computer Engineering at Aarhus University, Denmark.",
 
   // When not coding
   hobbies: [
     "Overthinking simple design decisions",
     "Maintaining a carefully curated Spotify coding playlist",
     "Caring too much about bread",
-    "Exploring human innovation, design- & game theory",
-    "Playing strategy games, shooters and indie titles",
+    "Playing strategy games, shooters and city builders",
   ],
 
   learning_goals: [
     "Keras, TensorFlow and CUDA",
-    "Understand Transformers and their attention mechanisms better",
-    "Building my own CNN",
     "Rust, either learn memory management or die trying", 
     "Swift + SwiftUI",
     "Framer motion, Unicorn studio, d3js & Rive",
